@@ -1,0 +1,50 @@
+name: Submit a Cyber Monday deal
+description: Share a Cyber Monday offer with a direct vendor source.
+title: "[Deal] Vendor — product"
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Vendor and product
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Hosting & VPS
+        - Privacy & VPN
+        - Creator Software
+        - Developer Tools
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official vendor URL
+      description: Use a direct link without affiliate, referral, or tracking parameters.
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Price and terms
+      description: Include the upfront amount, currency, billing term, coupon, renewal, eligibility, and published expiry where available.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Vendor affiliation
+      description: Describe any relationship with the vendor or enter None.
+    validations:
+      required: true
