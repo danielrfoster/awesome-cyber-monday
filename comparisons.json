@@ -1,0 +1,326 @@
+{
+  "reviewed_on": "2026-11-30",
+  "currency": "USD",
+  "maintainer": "Daniel Foster",
+  "affiliated_provider": "RackVector",
+  "notes": {
+    "prices": "USD, excluding taxes and add-ons. Null means unverified or unlisted in the cited source.",
+    "term_totals": "Count full terms required for each horizon. Use documented renewal when available, otherwise model continued pricing. A sold-out plan remains a catalog reference.",
+    "gpu_totals": "Compare listed compute charges only; package specifications and GPU allocation can differ.",
+    "retail": "US listings and reference prices, with Cyber Monday discounts unverified."
+  },
+  "sources": {
+    "rackvector": "https://rackvector.com/black-friday-cyber-monday-2026",
+    "green_premium": "https://greencloudvps.com/billing/store/premium-kvm-sale",
+    "green_budget": "https://greencloudvps.com/billing/store/budget-kvm-sale",
+    "green_announcement": "https://lowendtalk.com/discussion/222534/greencloud-is-turning-13-exclusive-deals-giveaways-quizzes-games/p100",
+    "interserver": "https://www.interserver.net/vps/",
+    "vps_mart": "https://www.vps-mart.com/linux-vps",
+    "vps_mart_pricing": "https://www.vps-mart.com/pricing",
+    "hostinger": "https://www.hostinger.com/black-friday-vps-deals",
+    "hostinger_specs": "https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/",
+    "runpod": "https://www.runpod.io/pricing",
+    "ryzen": "https://www.bestbuy.com/product/amd-ryzen-7-9800x3d-8-core-16-thread-4-7-ghz-5-2-ghz-max-boost-socket-am5-pci-express-5-0-unlocked-desktop-processor-silver/12122512",
+    "rtx": "https://www.bestbuy.com/product/nvidia-geforce-rtx-5090-32gb-founders-edition/6614151",
+    "ssd": "https://www.bestbuy.com/product/samsung-990-pro-2tb-internal-ssd-pcle-gen-4x4-nvme/6523595",
+    "ssd_warranty": "https://semiconductor.samsung.com/consumer-storage/support/warranty/"
+  },
+  "linux_vps": {
+    "horizons_months": [
+      3,
+      6,
+      12,
+      24,
+      36
+    ],
+    "plans": [
+      {
+        "id": "greencloud-milan",
+        "provider": "GreenCloud",
+        "plan": "EPYCNYC-3",
+        "location": "Staten Island, NY",
+        "price_class": "catalog",
+        "availability": "sold_out",
+        "billing": [
+          {
+            "months": 3,
+            "initial_usd": 20,
+            "monthly_equivalent_usd": 6.67,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 20,
+              "6": 40,
+              "12": 80,
+              "24": 160,
+              "36": 240
+            }
+          }
+        ],
+        "cores": 4,
+        "cpu": "AMD EPYC Milan",
+        "disk_gb": 60,
+        "disk": "NVMe RAID-10",
+        "transfer_tb": 8,
+        "port_mbps": 10000,
+        "ipv4": "1 IPv4",
+        "ipv6": "/64",
+        "backup": "1 backup or snapshot slot",
+        "source": "green_premium",
+        "terms": "No money-back refund listed.",
+        "ram_gb": 8
+      },
+      {
+        "id": "greencloud-rome",
+        "provider": "GreenCloud",
+        "plan": "BudgetKVMNYC-3",
+        "location": "Staten Island, NY",
+        "price_class": "catalog",
+        "availability": "sold_out",
+        "billing": [
+          {
+            "months": 12,
+            "initial_usd": 45,
+            "monthly_equivalent_usd": 3.75,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 45,
+              "6": 45,
+              "12": 45,
+              "24": 90,
+              "36": 135
+            }
+          }
+        ],
+        "cores": 4,
+        "cpu": "AMD EPYC Rome",
+        "disk_gb": 60,
+        "disk": "NVMe RAID-10",
+        "transfer_tb": 8,
+        "port_mbps": 10000,
+        "ipv4": "1 IPv4",
+        "ipv6": "/64",
+        "backup": "1 backup or snapshot slot",
+        "source": "green_budget",
+        "terms": "No money-back refund listed.",
+        "ram_gb": 8
+      },
+      {
+        "id": "hostinger-kvm-2",
+        "provider": "Hostinger",
+        "plan": "KVM 2",
+        "location": "US-facing pricing",
+        "price_class": "seasonal_campaign",
+        "availability": "check_checkout",
+        "billing": [
+          {
+            "months": 24,
+            "initial_usd": 210.96,
+            "renewal_usd": 359.76,
+            "monthly_equivalent_usd": 8.79,
+            "cash_paid_by_month_usd": {
+              "3": 210.96,
+              "6": 210.96,
+              "12": 210.96,
+              "24": 210.96,
+              "36": 570.72
+            }
+          }
+        ],
+        "cores": 2,
+        "cpu": "AMD EPYC, generation unlisted",
+        "disk_gb": 100,
+        "disk": "NVMe",
+        "transfer_tb": 8,
+        "port_mbps": 1000,
+        "ipv4": "1 IPv4",
+        "ipv6": "1 IPv6",
+        "backup": "Weekly backups and manual snapshots",
+        "source": "hostinger",
+        "spec_source": "hostinger_specs",
+        "terms": "Published renewal at $14.99/mo for another 24 months. CPU credits and 300 MB/s I/O limit are documented.",
+        "ram_gb": 8
+      },
+      {
+        "id": "interserver-4-slices",
+        "provider": "InterServer",
+        "plan": "Linux VPS, 4 slices",
+        "location": "US listing",
+        "price_class": "standard_monthly",
+        "availability": "check_checkout",
+        "billing": [
+          {
+            "months": 1,
+            "initial_usd": 12,
+            "monthly_equivalent_usd": 12,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 36,
+              "6": 72,
+              "12": 144,
+              "24": 288,
+              "36": 432
+            }
+          }
+        ],
+        "cores": 2,
+        "cpu": null,
+        "disk_gb": 160,
+        "disk": "SSD",
+        "transfer_tb": 8,
+        "port_mbps": 10000,
+        "ipv4": null,
+        "ipv6": null,
+        "backup": null,
+        "source": "interserver",
+        "terms": "Static public IP advertised. Confirm family and allocation. Shared uplink per provider.",
+        "ram_gb": 8
+      },
+      {
+        "id": "rackvector-bfcm-8g",
+        "provider": "RackVector",
+        "plan": "BFCM-8G base",
+        "location": "Base price, location-dependent",
+        "price_class": "seasonal_campaign",
+        "availability": "check_checkout",
+        "billing": [
+          {
+            "months": 1,
+            "initial_usd": 11.99,
+            "monthly_equivalent_usd": 11.99,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 35.97,
+              "6": 71.94,
+              "12": 143.88,
+              "24": 287.76,
+              "36": 431.64
+            }
+          },
+          {
+            "months": 12,
+            "initial_usd": 79,
+            "monthly_equivalent_usd": 6.58,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 79,
+              "6": 79,
+              "12": 79,
+              "24": 158,
+              "36": 237
+            }
+          },
+          {
+            "months": 36,
+            "initial_usd": 159,
+            "monthly_equivalent_usd": 4.42,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 159,
+              "6": 159,
+              "12": 159,
+              "24": 159,
+              "36": 159
+            }
+          }
+        ],
+        "cores": 4,
+        "cpu": null,
+        "disk_gb": 60,
+        "disk": "NVMe",
+        "transfer_tb": null,
+        "port_mbps": null,
+        "ipv4": "1 dedicated IPv4",
+        "ipv6": null,
+        "backup": null,
+        "source": "rackvector",
+        "terms": "Campaign advertises 3–8 TB across plans and locations. Some locations cost more. Campaign ends 2026-12-04 at 12:42 UTC.",
+        "affiliated": true,
+        "ram_gb": 8
+      },
+      {
+        "id": "vps-mart-basic",
+        "provider": "VPS Mart",
+        "plan": "Basic Linux VPS",
+        "location": "USA",
+        "price_class": "prepay_discount",
+        "availability": "check_checkout",
+        "billing": [
+          {
+            "months": 36,
+            "initial_usd": 163.8,
+            "initial_is_estimate": true,
+            "monthly_equivalent_usd": 4.55,
+            "renewal_usd": null,
+            "cash_paid_by_month_usd": {
+              "3": 163.8,
+              "6": 163.8,
+              "12": 163.8,
+              "24": 163.8,
+              "36": 163.8
+            }
+          }
+        ],
+        "cores": 4,
+        "cpu": null,
+        "disk_gb": 140,
+        "disk": "SSD",
+        "transfer_tb": null,
+        "unmetered": true,
+        "port_mbps": 200,
+        "ipv4": "1 dedicated IPv4",
+        "ipv6": null,
+        "backup": "Once per 4 weeks",
+        "source": "vps_mart",
+        "terms": "36-month estimate uses the advertised $4.55/mo. Verify total and renewal at checkout.",
+        "ram_gb": 8
+      }
+    ]
+  },
+  "gpu_rental": {
+    "hourly_source": "runpod",
+    "monthly_source": "vps_mart_pricing",
+    "comparisons": [
+      {
+        "model": "GeForce RTX 5090",
+        "vram_gb": 32,
+        "runpod_hourly_usd": 1.39,
+        "vps_mart_monthly_usd": 419,
+        "equal_price_hours_per_month": 301.4,
+        "hourly_cost_at_80_hours_usd": 111.2,
+        "hourly_cost_at_480_hours_usd": 667.2
+      },
+      {
+        "model": "RTX PRO 6000",
+        "vram_gb": 96,
+        "runpod_hourly_usd": 2.69,
+        "vps_mart_monthly_usd": 649,
+        "equal_price_hours_per_month": 241.3,
+        "hourly_cost_at_80_hours_usd": 215.2,
+        "hourly_cost_at_480_hours_usd": 1291.2
+      }
+    ]
+  },
+  "retail_hardware": [
+    {
+      "component": "CPU",
+      "model": "AMD Ryzen 7 9800X3D",
+      "display_price_usd": 463.99,
+      "price_detail": "$15.01 below displayed comparable value. Campaign label unverified.",
+      "source": "ryzen"
+    },
+    {
+      "component": "GPU",
+      "model": "NVIDIA GeForce RTX 5090 Founders Edition",
+      "display_price_usd": 1999.99,
+      "price_detail": "Sold out in the reviewed listing. Stock reference.",
+      "source": "rtx"
+    },
+    {
+      "component": "SSD",
+      "model": "Samsung 990 PRO 2 TB",
+      "display_price_usd": 389.99,
+      "price_detail": "Low end of the displayed listing range. Verify seller and checkout total.",
+      "source": "ssd"
+    }
+  ]
+}

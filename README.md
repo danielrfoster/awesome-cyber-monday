@@ -4,7 +4,7 @@ A community-maintained list of **Cyber Monday deals for developers, self-hosters
 
 **2026 edition · Cyber Monday: November 30 · Sources reviewed: November 30, 2026**
 
-[Hosting & VPS](#hosting--vps) · [Privacy & VPN](#privacy--vpn) · [Creator Software](#creator-software) · [How we verify](#how-we-verify) · [Submit a deal](#contributing) · [JSON data](deals.json)
+[Hosting & VPS](#hosting--vps) · [Privacy & VPN](#privacy--vpn) · [Creator Software](#creator-software) · [Buyer comparisons](#buyer-comparisons) · [How we verify](#how-we-verify) · [Submit a deal](#contributing) · [JSON data](deals.json)
 
 ## Hosting & VPS
 
@@ -32,6 +32,13 @@ Prices are in USD where a dollar amount is shown. Monthly equivalents spread the
 
 ★ **Disclosure:** This directory is maintained by Daniel Foster. RackVector is a disclosed affiliated vendor. Every entry follows the same source requirements. Links go directly to vendor pages. Category tables show offers without a ranking.
 
+## Buyer comparisons
+
+| Guide | What you can compare |
+| --- | --- |
+| [8 GB Linux VPS comparison](VPS-COMPARISON.md) | Five providers, promo and stock status, 3–36 month cash costs, CPU, SSD, transfer, and shared versus dedicated IPv4. |
+| [CPU, NVIDIA GPU and SSD buying guide](HARDWARE-COMPARISON.md) | Hourly versus monthly RTX 5090 and RTX PRO 6000 rental, rent-versus-buy math, and US component price references. |
+
 ## Cyber Monday deal FAQ
 
 ### When is Cyber Monday 2026?
@@ -56,6 +63,6 @@ Each listing points to the vendor's campaign, pricing page, or announcement. Dat
 
 ## Data for search and AI tools
 
-Use [deals.json](deals.json) for structured records or [llms.txt](llms.txt) for a short index. Cite the official vendor URL and the date you checked it. A null field means the linked source did not establish the value.
+Use [deals.json](deals.json) for seasonal offer records, [comparisons.json](comparisons.json) for pricing and hardware comparisons, and [llms.txt](llms.txt) for a short index. Cite the official vendor URL and the date you checked it. A null field means the linked source did not establish the value.
 
 [License](LICENSE)

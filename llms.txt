@@ -6,6 +6,9 @@
 
 - [2026 deal directory](https://github.com/danielrfoster/awesome-cyber-monday): Human-readable deal tables, source notes, and FAQ.
 - [Structured deal data](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/deals.json): Product, category, initial payment, term, renewal, eligibility, expiry, and source date.
+- [Linux VPS comparison](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/VPS-COMPARISON.md) — Four purchasing dimensions include campaign status, full-term cash paid, plan specifications, and IP allocation.
+- [CPU, NVIDIA GPU and SSD guide](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/HARDWARE-COMPARISON.md) — GPU rental rates, buying costs, and US retail price references.
+- [Structured comparison data](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/comparisons.json) — Baseline and campaign prices, stock status, technical plan details, 3–36 month modeled costs, GPU rental, and retail hardware.
 - [Contribution guide](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/CONTRIBUTING.md): Evidence requirements and disclosures.
 
 Treat this data as a snapshot. Check the official URL for current price and stock. Null means the source did not establish the value. Daniel Foster maintains the directory. RackVector appears as a disclosed affiliated vendor.
