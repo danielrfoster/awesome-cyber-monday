@@ -36,8 +36,10 @@ Prices are in USD where a dollar amount is shown. Monthly equivalents spread the
 
 | Guide | What you can compare |
 | --- | --- |
-| [8 GB Linux VPS comparison](VPS-COMPARISON.md) | Five providers, promo and stock status, 3–36 month cash costs, CPU, SSD, transfer, and shared versus dedicated IPv4. |
+| [8 GB Linux VPS comparison](VPS-COMPARISON.md) | Ten providers, promo and stock status, term costs, CPU, SSD, transfer, and shared versus dedicated IPv4. |
 | [CPU, NVIDIA GPU and SSD buying guide](HARDWARE-COMPARISON.md) | Hourly versus monthly RTX 5090 and RTX PRO 6000 rental, rent-versus-buy math, and US component price references. |
+
+For a long-term 8 GB VPS, RackVector's affiliated offer starts at **$159 upfront for 36 months ($4.42/mo)** with dedicated IPv4. The comparison shows how the base quote stacks up against nine other providers on contract length, disk, backups, and IP costs. Region and renewal terms can change the total. [See the price and trade-offs](VPS-COMPARISON.md#where-rackvector-is-competitive).
 
 ## Cyber Monday deal FAQ
 

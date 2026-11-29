@@ -23,7 +23,26 @@
     "ryzen": "https://www.bestbuy.com/product/amd-ryzen-7-9800x3d-8-core-16-thread-4-7-ghz-5-2-ghz-max-boost-socket-am5-pci-express-5-0-unlocked-desktop-processor-silver/12122512",
     "rtx": "https://www.bestbuy.com/product/nvidia-geforce-rtx-5090-32gb-founders-edition/6614151",
     "ssd": "https://www.bestbuy.com/product/samsung-990-pro-2tb-internal-ssd-pcle-gen-4x4-nvme/6523595",
-    "ssd_warranty": "https://semiconductor.samsung.com/consumer-storage/support/warranty/"
+    "ssd_warranty": "https://semiconductor.samsung.com/consumer-storage/support/warranty/",
+    "hetzner": "https://www.hetzner.com/cloud/cost-optimized/",
+    "hetzner_rates": "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
+    "hetzner_rate_archive": "https://cloudtally.eu/hetzner-cloud-prices",
+    "hetzner_ip": "https://docs.hetzner.com/cloud/servers/primary-ips/overview/",
+    "ovhcloud": "https://us.ovhcloud.com/vps/",
+    "ovhcloud_bf": "https://us.ovhcloud.com/deals/",
+    "contabo": "https://contabo.com/en/vps/",
+    "contabo_setup": "https://help.contabo.com/en/support/solutions/articles/103000398194-why-is-there-a-setup-fee-on-my-core-vps-4-storage-vps-10-order-",
+    "contabo_fair_use": "https://help.contabo.com/en/support/solutions/articles/103000271195-are-there-any-bandwidth-or-traffic-limits-at-contabo/",
+    "contabo_bf": "https://contabo.com/blog/black-friday-2026/",
+    "netcup": "https://www.netcup.com/en/server/vps",
+    "netcup_config": "https://www.netcup.com/en/server/vps/vps-1000-g12.5-iv-24m-eu",
+    "netcup_bf": "https://www.netcup.com/en/deals/black-friday",
+    "vultr": "https://docs.vultr.com/product-overviews/cloud-compute",
+    "vultr_billing": "https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers",
+    "vultr_bandwidth": "https://docs.vultr.com/support/platform/billing/how-are-bandwidth-caps-calculated",
+    "vultr_ip": "https://docs.vultr.com/products/compute/instances/cloud-compute/networking/ipv4",
+    "vultr_price_archive": "https://infrarabbit.com/prices/vps/vultr/vc2-4c-8gb",
+    "vultr_sku_reference": "https://perunitprice.com/vps/8gb/"
   },
   "linux_vps": {
     "horizons_months": [
@@ -273,8 +292,240 @@
         "source": "vps_mart",
         "terms": "36-month estimate uses the advertised $4.55/mo. Verify total and renewal at checkout.",
         "ram_gb": 8
+      },
+      {
+        "id": "contabo-core-vps-4",
+        "provider": "Contabo",
+        "plan": "Core VPS 4",
+        "location": "EUR listing, region-dependent",
+        "ram_gb": 8,
+        "cores": 4,
+        "cpu": null,
+        "disk_gb": 100,
+        "disk": "SSD",
+        "port_mbps": 200,
+        "transfer_tb": null,
+        "unmetered": true,
+        "ipv4": "1 dedicated IPv4",
+        "ipv6": "IPv6 included, prefix unlisted",
+        "backup": "1 snapshot, automated backup sold separately",
+        "price_class": "introductory_rate",
+        "availability": "check_checkout",
+        "source": "contabo",
+        "related_sources": [
+          "contabo_setup",
+          "contabo_fair_use",
+          "contabo_bf"
+        ],
+        "price_quote": {
+          "currency": "EUR",
+          "displayed_monthly": 4.4,
+          "basis": "introductory_monthly_equivalent",
+          "advertised_intro_months": 24,
+          "minimum_term_months": null,
+          "billing_period_months": null,
+          "first_invoice": null,
+          "renewal_monthly": null,
+          "ip_fee_monthly": 0,
+          "one_month_term_setup_fee_applies": true
+        },
+        "promo": "Separate holiday announcement featured the 4 GB VPS Plus 2. The Core 4 listing displays introductory pricing.",
+        "highlight": "100 GB SSD and a snapshot accompany the low advertised intro rate.",
+        "terms": "The one-month term incurs a setup fee. Its amount and the €4.40 offer's invoice schedule and renewal were unverified. The 200 Mbps port is subject to fair use.",
+        "billing": [],
+        "reviewed_on": "2026-11-30"
+      },
+      {
+        "id": "hetzner-cx33",
+        "provider": "Hetzner",
+        "plan": "CX33",
+        "location": "Germany, EUR rate",
+        "ram_gb": 8,
+        "cores": 4,
+        "cpu": "Shared Intel/AMD x86, model unlisted",
+        "disk_gb": 80,
+        "disk": "NVMe",
+        "port_mbps": null,
+        "transfer_tb": 20,
+        "ipv4": "Public primary IPv4 optional",
+        "ipv6": "Primary IPv6 available",
+        "backup": null,
+        "price_class": "standard_hourly_with_monthly_cap",
+        "availability": "check_checkout_limited_stock",
+        "source": "hetzner",
+        "related_sources": [
+          "hetzner_rates",
+          "hetzner_rate_archive",
+          "hetzner_ip"
+        ],
+        "price_quote": {
+          "currency": "EUR",
+          "displayed_monthly": 8.49,
+          "basis": "published_monthly_cap_before_vat",
+          "minimum_term_months": 0,
+          "billing_period_months": 1,
+          "first_invoice": null,
+          "renewal_monthly": null,
+          "ip_fee_monthly": 0.5,
+          "monthly_with_ipv4": 8.99
+        },
+        "promo": "A separate Cyber Monday price for CX33 was unverified.",
+        "highlight": "80 GB NVMe and 20 TB of EU transfer with hourly billing.",
+        "terms": "Germany rate from the June tariff. Primary IPv4 costs €0.50/mo extra. The provider describes supply as limited. Confirm stock in console.",
+        "billing": [],
+        "reviewed_on": "2026-11-30"
+      },
+      {
+        "id": "netcup-vps-1000-g12-5",
+        "provider": "netcup",
+        "plan": "VPS 1000 G12.5",
+        "location": "EUR listing, location-dependent",
+        "ram_gb": 8,
+        "cores": 4,
+        "cpu": "Shared x86, model unlisted",
+        "disk_gb": 128,
+        "disk": "SSD",
+        "port_mbps": 2500,
+        "transfer_tb": null,
+        "unmetered": true,
+        "ipv4": "1 public IPv4 on dual-stack configuration",
+        "ipv6": "/64 on dual-stack configuration",
+        "backup": "Copy-on-write snapshots",
+        "price_class": "standard_term_quote",
+        "availability": "check_checkout",
+        "source": "netcup",
+        "related_sources": [
+          "netcup_config",
+          "netcup_bf"
+        ],
+        "price_quote": {
+          "currency": "EUR",
+          "displayed_monthly": 14.5,
+          "basis": "advertised_starting_monthly_equivalent_before_vat",
+          "minimum_term_months": 12,
+          "billing_period_months": null,
+          "first_invoice": null,
+          "renewal_monthly": null,
+          "ip_fee_monthly": 0
+        },
+        "promo": "A separate Black Friday page exists. A Cyber Monday price for the exact 8 GB plan was unverified.",
+        "highlight": "128 GB storage and a dual-stack option.",
+        "terms": "The catalog rate is tied to a 12-month contract. Confirm exact billing schedule by configuration. The linked 24-month model is billed in 24-month blocks and can throttle from 2.5 Gbps to 200 Mbps after more than 2 TB in a rolling 24-hour window.",
+        "billing": [],
+        "reviewed_on": "2026-11-30"
+      },
+      {
+        "id": "ovhcloud-vps-2",
+        "provider": "OVHcloud",
+        "plan": "VPS-2 (2027 range)",
+        "location": "US storefront",
+        "ram_gb": 8,
+        "cores": 4,
+        "cpu": null,
+        "disk_gb": 75,
+        "disk": "NVMe",
+        "port_mbps": 1000,
+        "transfer_tb": null,
+        "unmetered": true,
+        "ipv4": "1 dedicated IPv4",
+        "ipv6": null,
+        "backup": "Daily backup in standard catalog",
+        "price_class": "starting_price_with_separate_addon_promo",
+        "availability": "check_checkout",
+        "source": "ovhcloud",
+        "related_sources": [
+          "ovhcloud_bf"
+        ],
+        "price_quote": {
+          "currency": "USD",
+          "displayed_monthly": 8.5,
+          "basis": "catalog_starting_rate",
+          "minimum_term_months": null,
+          "billing_period_months": null,
+          "first_invoice": null,
+          "renewal_monthly": null,
+          "ip_fee_monthly": 0
+        },
+        "promo": "Verified holiday backup add-on trial for eligible new VPS orders. Base compute price is the catalog starting quote.",
+        "highlight": "75 GB NVMe, included daily backup and unmetered traffic in eligible regions.",
+        "terms": "Backup add-on trial lasts one to three months by commitment and can auto-renew. The 8 GB Asia-Pacific example is capped at 1 TB before speed drops to 10 Mbps. Check location and term for the first invoice.",
+        "billing": [],
+        "reviewed_on": "2026-11-30"
+      },
+      {
+        "id": "vultr-vc2-4c-8gb",
+        "provider": "Vultr",
+        "plan": "Cloud Compute vc2-4c-8gb",
+        "location": "USD SKU reference, location-dependent",
+        "ram_gb": 8,
+        "cores": 4,
+        "cpu": "Shared x86, model unlisted",
+        "disk_gb": 160,
+        "disk": "SSD",
+        "port_mbps": null,
+        "transfer_tb": 4,
+        "ipv4": "1 public IPv4 by default",
+        "ipv6": "Available",
+        "backup": null,
+        "price_class": "standard_hourly_with_monthly_cap",
+        "availability": "check_checkout",
+        "source": "vultr",
+        "related_sources": [
+          "vultr_billing",
+          "vultr_bandwidth",
+          "vultr_ip",
+          "vultr_price_archive",
+          "vultr_sku_reference"
+        ],
+        "price_quote": {
+          "currency": "USD",
+          "displayed_monthly": 40,
+          "basis": "third_party_catalog_benchmark",
+          "minimum_term_months": 0,
+          "billing_period_months": 1,
+          "first_invoice": null,
+          "renewal_monthly": null,
+          "ip_fee_monthly": 0,
+          "reference_checked_on": "2026-10-27"
+        },
+        "promo": "A Cyber Monday price for this SKU was unverified.",
+        "highlight": "Hourly billing and a 160 GB SSD reference configuration.",
+        "terms": "Historical public SKU price from InfraRabbit. Verify the price and region in Vultr before ordering. Stopped instances keep billing until destroyed. Transfer accrues hourly and overage can apply.",
+        "billing": [],
+        "reviewed_on": "2026-11-30"
       }
-    ]
+    ],
+    "notes": {
+      "price_quote": "Advertised monthly bases can represent an intro rate, a catalog starting rate, or a monthly cap. Vultr's figure is a dated catalog benchmark. Currency and basis accompany each quote. An empty billing array means no full-invoice model is supplied for that example. Confirm current stock, final checkout, and billing terms."
+    },
+    "rackvector_price_examples": {
+      "source": "rackvector",
+      "affiliated": true,
+      "base_price_36_months_usd": [
+        {
+          "ram_gb": 2,
+          "upfront_usd": 49
+        },
+        {
+          "ram_gb": 4,
+          "upfront_usd": 89
+        },
+        {
+          "ram_gb": 8,
+          "upfront_usd": 159
+        }
+      ],
+      "eight_gb_selected_regions_36_months_usd": [
+        {
+          "location": "Singapore",
+          "upfront_usd": 249
+        },
+        {
+          "location": "Tokyo IIJ",
+          "upfront_usd": 249
+        }
+      ]
+    }
   },
   "gpu_rental": {
     "hourly_source": "runpod",
