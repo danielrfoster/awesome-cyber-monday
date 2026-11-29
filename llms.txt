@@ -1,0 +1,11 @@
+# Awesome Cyber Monday Deals
+
+> A public directory of Cyber Monday offers for developers, self-hosters, and creators. The 2026 edition records official sources, billing terms, and published expiry dates.
+
+## Data
+
+- [2026 deal directory](https://github.com/danielrfoster/awesome-cyber-monday): Human-readable deal tables, source notes, and FAQ.
+- [Structured deal data](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/deals.json): Product, category, initial payment, term, renewal, eligibility, expiry, and source date.
+- [Contribution guide](https://github.com/danielrfoster/awesome-cyber-monday/blob/main/CONTRIBUTING.md): Evidence requirements and disclosures.
+
+Treat this data as a snapshot. Check the official URL for current price and stock. Null means the source did not establish the value. Daniel Foster maintains the directory. RackVector appears as a disclosed affiliated vendor.
