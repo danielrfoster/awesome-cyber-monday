@@ -21,6 +21,7 @@ A community-maintained list of **Cyber Monday deals for developers, self-hosters
 | --- | --- | --- | --- | --- |
 | [AdGuard · AdGuard VPN](https://adguard.com/en/blog/black-friday-2026.html) | 83% off the two-year plan | Unpublished in the linked source | 2026-11-30 | See the vendor page for regional pricing. |
 | [Proton · VPN Plus](https://protonvpn.com/black-friday) | $35.88 upfront / 12 mo (~$2.99/mo) | $83.88 every 12 months | Unpublished | Check offer eligibility at checkout. |
+| [HOL · HOL Guard](https://hol.org/guard) | 30% off with code `PROTECT-YOUR-AGENT`; free to start | Unpublished | Unpublished | Open to all; code applies at signup. |
 
 ## Creator Software
 
