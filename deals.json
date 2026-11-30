@@ -150,6 +150,27 @@
       "terms_url": null,
       "maintainer_affiliated": false,
       "source_checked_on": "2026-11-30"
+    },
+    {
+      "id": "hol-guard",
+      "vendor": "HOL",
+      "product": "HOL Guard",
+      "category": "Privacy & VPN",
+      "description": "A firewall for any AI agent. It checks agent tool calls before they run.",
+      "currency": null,
+      "initial_total": null,
+      "initial_months": null,
+      "monthly_equivalent": null,
+      "discount": "30% off with code PROTECT-YOUR-AGENT",
+      "renewal": null,
+      "coupon": "PROTECT-YOUR-AGENT",
+      "ends_on": null,
+      "ends_at": null,
+      "eligibility": "Open to all; free to start, code applies at signup.",
+      "source_url": "https://hol.org/guard",
+      "terms_url": null,
+      "maintainer_affiliated": false,
+      "source_checked_on": "2026-11-29"
     }
   ]
 }
