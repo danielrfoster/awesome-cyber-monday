@@ -27,6 +27,7 @@ A community-maintained list of **Cyber Monday deals for developers, self-hosters
 | Offer | Initial price or discount | Renewal | Published end date | Eligibility and pricing |
 | --- | --- | --- | --- | --- |
 | [Ecamm · Ecamm Live Standard](https://www.ecamm.com/blackfriday/) | $115.20 upfront / 12 mo (~$9.60/mo) · `BFCM26` | Renews at the regular annual price | 2026-11-30 | New customers on eligible annual plans. |
+| [Molyin · Starter Annual & Credit Packs](https://molyin.com/black-friday) | $95.90 upfront / 12 mo (~$7.99/mo, extra 20% off annual) · Plus Pack 10k credits $79.20 (was $99) · Auto-applied | Renews at regular annual price ($119.88/yr); credit packs never expire | 2026-12-08 | Eligible annual plans and Plus/Max credit packs. |
 
 Prices are in USD where a dollar amount is shown. Monthly equivalents spread the upfront payment over its term. Taxes, eligibility, location, and stock can change the checkout total.
 
