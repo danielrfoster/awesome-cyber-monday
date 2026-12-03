@@ -4,7 +4,7 @@ A community-maintained list of **Cyber Monday deals for developers, self-hosters
 
 **2026 edition · Cyber Monday: November 30 · Sources reviewed: November 30, 2026**
 
-[Hosting & VPS](#hosting--vps) · [Privacy & VPN](#privacy--vpn) · [Creator Software](#creator-software) · [Buyer comparisons](#buyer-comparisons) · [How we verify](#how-we-verify) · [Submit a deal](#contributing) · [JSON data](deals.json)
+[Hosting & VPS](#hosting--vps) · [Privacy & VPN](#privacy--vpn) · [Creator Software](#creator-software) · [Productivity & SaaS](#productivity--saas) · [Buyer comparisons](#buyer-comparisons) · [How we verify](#how-we-verify) · [Submit a deal](#contributing) · [JSON data](deals.json)
 
 ## Hosting & VPS
 
@@ -27,6 +27,12 @@ A community-maintained list of **Cyber Monday deals for developers, self-hosters
 | Offer | Initial price or discount | Renewal | Published end date | Eligibility and pricing |
 | --- | --- | --- | --- | --- |
 | [Ecamm · Ecamm Live Standard](https://www.ecamm.com/blackfriday/) | $115.20 upfront / 12 mo (~$9.60/mo) · `BFCM26` | Renews at the regular annual price | 2026-11-30 | New customers on eligible annual plans. |
+
+## Productivity & SaaS
+
+| Offer | Initial price or discount | Renewal | Published end date | Eligibility and pricing |
+| --- | --- | --- | --- | --- |
+| [Taskade · Yearly plans](https://www.taskade.com/pricing) | 30% off the first invoice on yearly plans · `CYBER` | Standard plan pricing at renewal | 2026-12-31 | New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Type CYBER on the payment page. |
 
 Prices are in USD where a dollar amount is shown. Monthly equivalents spread the upfront payment over its term. Taxes, eligibility, location, and stock can change the checkout total.
 
