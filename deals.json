@@ -150,6 +150,27 @@
       "terms_url": null,
       "maintainer_affiliated": false,
       "source_checked_on": "2026-11-30"
+    },
+    {
+      "id": "taskade-cyber-yearly",
+      "vendor": "Taskade",
+      "product": "Yearly plans",
+      "category": "Productivity & SaaS",
+      "description": "Taskade Genesis builds a working app from one prompt. Taskade EVE runs agents and automations in the workspace.",
+      "currency": null,
+      "initial_total": null,
+      "initial_months": 12,
+      "monthly_equivalent": null,
+      "discount": "30% off the first invoice on yearly plans",
+      "renewal": "Standard plan pricing at renewal",
+      "coupon": "CYBER",
+      "ends_on": "2026-12-31",
+      "ends_at": "2027-01-01T08:00:00Z",
+      "eligibility": "New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Type CYBER on the payment page.",
+      "source_url": "https://www.taskade.com/pricing",
+      "terms_url": null,
+      "maintainer_affiliated": false,
+      "source_checked_on": "2026-12-03"
     }
   ]
 }
